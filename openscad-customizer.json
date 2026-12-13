@@ -1,0 +1,7 @@
+{
+  "title": "Square Bar Collet",
+  "description": "Holds square bar stock centred in a 3-jaw lathe chuck. Any bar size from 2 to 12 mm.",
+  "files": [
+    { "path": "square_bar_collet.scad", "title": "Square bar collet", "description": "One collet, sized to your bar", "thumbnail": "showcase/img/hero.png" }
+  ]
+}
