@@ -9,8 +9,9 @@ Remix of [Square bar collet set 2mm .. 12mm](https://www.printables.com/model/31
 
 ## Using the Customizer
 
-1. Set **bar_size** to the side of your square bar (2 to 12 mm, in 0.5 mm steps).
-2. Leave the rest alone for a collet like the original, or change the body to suit your chuck.
+1. Pick **units** (mm or inches). It only applies to bar_size; everything else is in mm.
+2. Set **bar_size** to the side of your square bar, e.g. 6 mm or 0.25 in. Any size up to 50 (mm or in) works in 1/16 steps; type in the box for values the slider skips.
+3. Leave the body settings at **0** to auto-size. Up to a 12 mm bar you get the original collet; bigger bars get a bigger body with the same wall thickness. Enter your own values to fit your chuck.
 
 Useful extras:
 - **clearance:** extra room in the square hole. The original uses 0. Try 0.1-0.3 mm if the bar won't go in.
