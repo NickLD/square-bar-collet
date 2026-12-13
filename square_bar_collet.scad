@@ -7,9 +7,9 @@
 // Units for bar_size only (everything else is mm)
 units = "mm"; // [mm:Millimetres, in:Inches]
 // Side of the square bar, in the units above (e.g. 6 mm or 0.25 in)
-bar_size = 6; // [0.125:0.0625:50]
+bar_size = 6; // [0.125:0.0001:50]
 // Extra room added to the bore side, mm (original uses 0)
-clearance = 0; // [0:0.05:1]
+clearance = 0; // [0:0.01:1]
 
 /* [Body] */
 // Leave the 0s for auto: the original's body up to a 12 mm bar, growing for bigger bars
